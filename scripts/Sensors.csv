@@ -1,0 +1,44 @@
+index;group;field;column;label
+0;F0000400_0;Temp0;cpu_p0_C;P-core 0
+1;F0000400_0;Temp1;cpu_p1_C;P-core 1
+2;F0000400_0;Temp2;cpu_p2_C;P-core 2
+3;F0000400_0;Temp3;cpu_p3_C;P-core 3
+4;F0000400_0;Temp4;cpu_p4_C;P-core 4
+5;F0000400_0;Temp5;cpu_p5_C;P-core 5
+6;F0000400_0;Temp6;cpu_e6_C;E-core 6
+7;F0000400_0;Temp7;cpu_e7_C;E-core 7
+8;F0000400_0;Temp8;cpu_e8_C;E-core 8
+9;F0000400_0;Temp9;cpu_e9_C;E-core 9
+10;F0000400_0;Temp10;cpu_e10_C;E-core 10
+11;F0000400_0;Temp11;cpu_e11_C;E-core 11
+12;F0000400_0;Temp12;cpu_e12_C;E-core 12
+13;F0000400_0;Temp13;cpu_e13_C;E-core 13
+14;F0000400_0;Temp510;cpu_package_C;CPU Package
+15;F0000400_0;Temp511;cpu_max_C;Core Max
+16;F0000400_0;Other0;cpu_core0_throttle;P-core 0 Thermal Throttling
+17;F0000400_0;Other1;cpu_core1_throttle;P-core 1 Thermal Throttling
+18;F0000400_0;Other2;cpu_core2_throttle;P-core 2 Thermal Throttling
+19;F0000400_0;Other3;cpu_core3_throttle;P-core 3 Thermal Throttling
+20;F0000400_0;Other4;cpu_core4_throttle;P-core 4 Thermal Throttling
+21;F0000400_0;Other5;cpu_core5_throttle;P-core 5 Thermal Throttling
+22;F0000400_0;Other6;cpu_core6_throttle;E-core 6 Thermal Throttling
+23;F0000400_0;Other7;cpu_core7_throttle;E-core 7 Thermal Throttling
+24;F0000400_0;Other8;cpu_core8_throttle;E-core 8 Thermal Throttling
+25;F0000400_0;Other9;cpu_core9_throttle;E-core 9 Thermal Throttling
+26;F0000400_0;Other10;cpu_core10_throttle;E-core 10 Thermal Throttling
+27;F0000400_0;Other11;cpu_core11_throttle;E-core 11 Thermal Throttling
+28;F0000400_0;Other12;cpu_core12_throttle;E-core 12 Thermal Throttling
+29;F0000400_0;Other13;cpu_core13_throttle;E-core 13 Thermal Throttling
+30;F0000400_0;Other42;cpu_package_throttle;Package/Ring Thermal Throttling
+31;F0000400_0;Other43;cpu_critical;Package/Ring Critical Temperature
+32;F0002A00_0;Power0;cpu_package_W;CPU Package Power
+33;F7006687_0;Temp2;mos_C;MOS
+34;F7006687_0;Volt16;board_12V;+12V
+35;F7006687_0;Fan0;cpu_fan_rpm;CPU
+36;E0002000_20;Temp0;gpu_C;GPU Temperature
+37;E0002000_20;Temp4;vram_junction_C;GPU Memory Junction Temperature
+38;E0002000_20;Temp5;gpu_hotspot_C;GPU Hot Spot Temperature
+39;E0002000_20;Volt5;pcie_12V;GPU PCIe +12V Input Voltage
+40;E0002000_20;Volt6;gpu_12vhpwr_V;GPU 12VHPWR Voltage
+41;E0002000_20;Power5;pcie_12V_W;GPU PCIe +12V Input Power
+42;E0002000_20;Power6;gpu_12vhpwr_W;GPU 12VHPWR Power
